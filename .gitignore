@@ -1,0 +1,8 @@
+GiveriaHelper.settings
+GiveriaHelper.state
+GiveriaHelper.control
+GiveriaHelper-v*.log
+*.user
+*.suo
+bin/
+obj/
